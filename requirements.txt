@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pillow
+pytesseract
+pdfplumber
+python-dotenv
+openai  # Only if using fallback GPT
